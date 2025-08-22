@@ -1,0 +1,62 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Button renders correctly with default props 1`] = `
+<View
+  accessibilityRole="button"
+  accessibilityState={
+    Object {
+      "busy": false,
+      "disabled": false,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    Object {
+      "alignItems": "center",
+      "alignSelf": "flex-start",
+      "backgroundColor": "#6200EE",
+      "borderColor": "transparent",
+      "borderRadius": 8,
+      "borderWidth": 0,
+      "flexDirection": "row",
+      "justifyContent": "center",
+      "opacity": 1,
+      "paddingHorizontal": 12,
+      "paddingVertical": 8,
+      "width": undefined,
+    }
+  }
+  testID="button"
+>
+  <Text
+    accessibilityRole="text"
+    accessible={true}
+    ellipsizeMode="tail"
+    numberOfLines={1}
+    style={
+      Object {
+        "color": "#FFFFFF",
+        "fontFamily": "System",
+        "fontSize": 14,
+        "fontStyle": "normal",
+        "fontWeight": "bold",
+        "letterSpacing": 0.25,
+        "lineHeight": 21,
+        "textAlign": "center",
+        "textDecorationLine": "none",
+      }
+    }
+  >
+    Test Button
+  </Text>
+</View>
+`;

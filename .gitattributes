@@ -1,0 +1,20 @@
+# Handle line endings automatically for all files
+* text=auto eol=lf
+
+# Force binary files to have LF line endings
+*.{png,jpg,jpeg,gif,ico,webp,woff,woff2,ttf,eot} binary
+
+# Don't process node_modules
+node_modules/** -text
+
+# Handle long paths in node_modules
+node_modules/@react-native/community-cli-plugin/node_modules/@react-native/debugger-frontend/dist/third-party/front_end/models/issues_manager/descriptions/* -text
+
+# Don't process build artifacts
+android/app/build/** -text
+
+# Don't process debug logs
+*.log -text
+
+# Explicitly handle JS/TS files
+*.{js,jsx,ts,tsx,json,css,scss,md,html} text eol=lf
