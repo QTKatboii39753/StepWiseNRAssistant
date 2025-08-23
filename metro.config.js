@@ -1,25 +1,49 @@
-const { getDefaultConfig } = require('expo/metro-config');
+const { getDefaultConfig } = require('@expo/metro-config');
 const path = require('path');
 
-/** @type {import('expo/metro-config').MetroConfig} */
-const config = getDefaultConfig(__dirname);
+const defaultConfig = getDefaultConfig(__dirname);
 
-// Enable Hermes for faster builds and better performance
-config.transformer = {
-  ...config.transformer,
-  getTransformOptions: async () => ({
-    transform: {
-      experimentalImportSupport: false,
-      inlineRequires: true,
-    },
-  }),
-};
-
-// Add support for more file extensions
-config.resolver = {
-  ...config.resolver,
-  assetExts: [...config.resolver.assetExts, 'cjs', 'mjs', 'png', 'jpg', 'jpeg', 'gif'],
-  sourceExts: [...config.resolver.sourceExts, 'jsx', 'js', 'ts', 'tsx', 'cjs', 'mjs', 'json'],
+const config = {
+  ...defaultConfig,
+  transformer: {
+    ...defaultConfig.transformer,
+    getTransformOptions: async () => ({
+      transform: {
+        experimentalImportSupport: false,
+        inlineRequires: true,
+      },
+    }),
+    babelTransformerPath: require.resolve('react-native-svg-transformer'),
+  },
+  resolver: {
+    ...defaultConfig.resolver,
+    assetExts: [
+      ...defaultConfig.resolver.assetExts.filter(ext => ext !== 'svg'),
+      'cjs',
+      'mjs',
+      'json',
+      'txt',
+      'png',
+      'jpg',
+      'jpeg',
+      'gif',
+    ],
+    sourceExts: [
+      ...defaultConfig.resolver.sourceExts,
+      'jsx',
+      'js',
+      'json',
+      'ts',
+      'tsx',
+      'cjs',
+      'mjs',
+      'svg',
+    ],
+  },
+  watchFolders: [
+    ...defaultConfig.watchFolders,
+    // Add any additional folders to watch
+  ],
 };
 
 module.exports = config;

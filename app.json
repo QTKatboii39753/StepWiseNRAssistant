@@ -24,7 +24,10 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#FFFFFF"
       },
-      "package": "com.chai_chai.neurodiverseroutineassistant"
+      "package": "com.chai_chai.neurodiverseroutineassistant",
+      "jsEngine": "jsc",
+      "softwareKeyboardLayoutMode": "pan",
+      "edgeToEdgeEnabled": true
     },
     "web": {
       "favicon": "./assets/images/favicon.png"

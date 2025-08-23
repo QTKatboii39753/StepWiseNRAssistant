@@ -7,7 +7,8 @@
  *
  * @format
  */
-
+import { LogBox } from 'react-native';
+LogBox.ignoreLogs(['Warning: ...']); // Ignore specific warnings if needed
 import React, {type PropsWithChildren} from 'react';
 import {
   SafeAreaView,
