@@ -1,3 +1,12 @@
-module.exports = {
-  presets: ['module:metro-react-native-babel-preset'],
+module.exports = function(api) {
+  api.cache(true);
+  return {
+    presets: ['babel-preset-expo'],
+    plugins: [
+      '@babel/plugin-transform-private-methods',
+      '@babel/plugin-transform-class-properties',
+      '@babel/plugin-transform-private-property-in-object',
+      'react-native-reanimated/plugin' // If you're using react-native-reanimated
+    ]
+  };
 };

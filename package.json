@@ -24,7 +24,7 @@
     "react-native": "^0.79.5",
     "react-native-gesture-handler": "~2.24.0",
     "react-native-paper": "^5.0.0-rc.8",
-    "react-native-reanimated": "~3.17.4",
+    "react-native-reanimated": "~3.5.4",
     "react-native-safe-area-context": "^5.4.0",
     "react-native-screens": "~4.11.1",
     "react-native-svg": "^15.11.2",
@@ -34,6 +34,9 @@
   },
   "devDependencies": {
     "@babel/core": "^7.12.9",
+    "@babel/plugin-transform-class-properties": "^7.27.1",
+    "@babel/plugin-transform-private-methods": "^7.27.1",
+    "@babel/plugin-transform-private-property-in-object": "^7.27.1",
     "@babel/runtime": "^7.12.5",
     "@react-native-community/eslint-config": "^2.0.0",
     "@tsconfig/react-native": "^2.0.2",
